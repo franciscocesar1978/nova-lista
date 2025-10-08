@@ -1,0 +1,22 @@
+[
+    {
+        "produto": "arroz",
+        "quantidade": 3,
+        "preco": 24.0
+    },
+    {
+        "produto": "feijao",
+        "quantidade": 2,
+        "preco": 6.0
+    },
+    {
+        "produto": "açucar",
+        "quantidade": 10,
+        "preco": 5.0
+    },
+    {
+        "produto": "fuba",
+        "quantidade": 2,
+        "preco": 3.44
+    }
+]
